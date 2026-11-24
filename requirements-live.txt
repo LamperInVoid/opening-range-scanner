@@ -1,0 +1,2 @@
+-r requirements.txt
+fyers-apiv3>=3,<4
